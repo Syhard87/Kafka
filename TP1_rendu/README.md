@@ -4,6 +4,7 @@ Dossier de rendu du TP (équivalent du dossier `NOM_Prenom_Exam1` demandé : ren
 
 | Fichier / dossier | Contenu |
 |---|---|
+| **`guide_examen/`** | **pour refaire l'examen soi-même : `Guide_examen_pas_a_pas.docx` (quoi taper, regarder, calculer, écrire), `exam_b1.sql`, `exam_b3.sql`, `exam_colab.ipynb`** |
 | **`TP_1_reponses.docx`** | **l'énoncé avec, sous chaque question, la réponse : démarche, commandes, captures, explication** |
 | `compte_rendu.pdf`, `compte_rendu.docx` | compte rendu complet (A à F), avec captures et réponses |
 | `compte_rendu.md` | source du compte rendu |
