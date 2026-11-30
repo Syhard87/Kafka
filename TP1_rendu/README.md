@@ -4,7 +4,7 @@ Dossier de rendu du TP (équivalent du dossier `NOM_Prenom_Exam1` demandé : ren
 
 | Fichier / dossier | Contenu |
 |---|---|
-| **`guide_examen/`** | **pour refaire l'examen soi-même : `Guide_examen_pas_a_pas.docx` (quoi taper, regarder, calculer, écrire), `exam_b1.sql`, `exam_b3.sql`, `exam_colab.ipynb`** |
+| **`guide_examen/`** | **pour refaire l'examen soi-même, tout dans Colab (sans Docker) : `Guide_examen_pas_a_pas.docx`, notebook 1 `exam_kafka_flink_colab.ipynb` (A, B), notebook 2 `exam_colab.ipynb` (C, D, E), `installer_kafka_flink.sh` (Kafka 3 brokers + Flink), `exam_b1.sql`, `exam_b3.sql`** |
 | **`TP_1_reponses.docx`** | **l'énoncé avec, sous chaque question, la réponse : démarche, commandes, captures, explication** |
 | `compte_rendu.pdf`, `compte_rendu.docx` | compte rendu complet (A à F), avec captures et réponses |
 | `compte_rendu.md` | source du compte rendu |
